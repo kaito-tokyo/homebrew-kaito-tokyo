@@ -1,6 +1,6 @@
 cask "ldtx" do
-  version "0.3.7"
-  sha256 "368aab5446bb76e047e4593f852af3ba37338844de319f769377e641936dce26"
+  version "0.3.8"
+  sha256 "722c4e7931d9c4773dab79c72eae0f92837e9024eb239ab0084c2add63fec6b8"
 
   url "https://github.com/kaito-tokyo/LDTX/releases/download/v#{version}/LDTX-v#{version}.dmg"
   name "LDTX"
